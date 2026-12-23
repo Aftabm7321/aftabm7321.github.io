@@ -1,12 +1,11 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { PROJECTS } from '../data/portfolio';
-import { Icon } from '../shared/icon';
 import { Reveal } from '../shared/reveal';
 import { ProjectVisual } from './project-visual';
 
 @Component({
   selector: 'app-projects',
-  imports: [Icon, ProjectVisual, Reveal],
+  imports: [ProjectVisual, Reveal],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <section id="projects" class="section" aria-labelledby="projects-title">
@@ -35,11 +34,6 @@ import { ProjectVisual } from './project-visual';
                     <li>{{ item }}</li>
                   }
                 </ul>
-                @if (project.link; as link) {
-                  <a class="visit" [href]="link.url" target="_blank" rel="noopener">
-                    {{ link.label }}<app-icon name="arrow" />
-                  </a>
-                }
               </div>
             </article>
           }

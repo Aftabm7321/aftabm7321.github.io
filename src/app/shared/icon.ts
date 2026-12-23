@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 
 export type IconName =
-  'mail' | 'download' | 'linkedin' | 'github' | 'pin' | 'sun' | 'moon' | 'menu' | 'close' | 'arrow';
+  'mail' | 'download' | 'linkedin' | 'github' | 'pin' | 'sun' | 'moon' | 'menu' | 'close';
 
 /** Decorative inline icon. The surrounding link or button supplies the accessible name. */
 @Component({
@@ -34,9 +34,6 @@ export type IconName =
         }
         @case ('close') {
           <path d="M5.5 5.5l13 13M18.5 5.5l-13 13" />
-        }
-        @case ('arrow') {
-          <path d="M7 17L17 7M8.5 7H17v8.5" />
         }
         @case ('linkedin') {
           <path

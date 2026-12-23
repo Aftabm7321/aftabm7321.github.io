@@ -8,7 +8,7 @@ export const PROFILE = {
   email: 'mehul2001prajapati@gmail.com',
   linkedin: 'https://www.linkedin.com/in/mehul-prajapati-51551813/',
   github: 'https://github.com/mehulprajapati-dev295',
-  resume: 'Mehul_Prajapati_Resume.pdf',
+  resume: 'Mehul_Prajapati_Resume_2027.pdf',
 } as const;
 
 export const NAV_SECTIONS = [

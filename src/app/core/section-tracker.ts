@@ -11,6 +11,7 @@ export class SectionTracker {
     const window = this.document.defaultView;
     if (!window) return;
 
+    const destroyRef = inject(DestroyRef);
     let frame = 0;
     const schedule = () => {
       frame ||= window.requestAnimationFrame(() => {
@@ -23,11 +24,11 @@ export class SectionTracker {
       window.addEventListener('scroll', schedule, { passive: true });
       window.addEventListener('resize', schedule);
       schedule();
-    });
-    inject(DestroyRef).onDestroy(() => {
-      window.removeEventListener('scroll', schedule);
-      window.removeEventListener('resize', schedule);
-      window.cancelAnimationFrame(frame);
+      destroyRef.onDestroy(() => {
+        window.removeEventListener('scroll', schedule);
+        window.removeEventListener('resize', schedule);
+        window.cancelAnimationFrame(frame);
+      });
     });
   }
 

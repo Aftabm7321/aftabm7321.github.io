@@ -9,48 +9,7 @@ import { Icon } from '../shared/icon';
   imports: [Icon],
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: { '(keydown.escape)': 'menuOpen.set(false)' },
-  template: `
-    <header>
-      <div class="bar container">
-        <a class="brand" href="#top" (click)="menuOpen.set(false)">{{ name }}</a>
-
-        <nav id="site-nav" aria-label="Sections" [class.open]="menuOpen()">
-          <ul>
-            @for (section of sections; track section.id) {
-              <li>
-                <a
-                  [href]="'#' + section.id"
-                  [attr.aria-current]="tracker.current() === section.id ? 'location' : null"
-                  (click)="menuOpen.set(false)"
-                  >{{ section.label }}</a
-                >
-              </li>
-            }
-          </ul>
-        </nav>
-
-        <button
-          type="button"
-          class="icon-button"
-          [attr.aria-label]="themeLabel()"
-          [title]="themeLabel()"
-          (click)="themes.toggle()"
-        >
-          <app-icon [name]="themes.theme() === 'dark' ? 'sun' : 'moon'" />
-        </button>
-        <button
-          type="button"
-          class="icon-button menu-button"
-          aria-controls="site-nav"
-          [attr.aria-expanded]="menuOpen()"
-          aria-label="Menu"
-          (click)="menuOpen.set(!menuOpen())"
-        >
-          <app-icon [name]="menuOpen() ? 'close' : 'menu'" />
-        </button>
-      </div>
-    </header>
-  `,
+  templateUrl: './header.html',
   styleUrl: './header.scss',
 })
 export class Header {

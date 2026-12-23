@@ -3,7 +3,7 @@ section {
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
   align-items: center;
   gap: clamp(2rem, 5vw, 5rem);
-  min-height: min(calc(100svh - var(--header-height)), 47rem);
+  min-height: min(calc(100svh - var(--header-height)), 41rem);
   padding-block: 3.5rem;
 }
 

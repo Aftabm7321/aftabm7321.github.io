@@ -84,7 +84,6 @@ export interface Project {
   highlights: string[];
   stack: string[];
   visual: VisualKind;
-  link?: { url: string; label: string };
 }
 
 export const PROJECTS: Project[] = [
@@ -100,7 +99,6 @@ export const PROJECTS: Project[] = [
     ],
     stack: ['Angular', 'TypeScript', 'Django', 'PostgreSQL', 'Redis'],
     visual: 'documents',
-    link: { url: 'https://xemi.io', label: 'Visit xemi.io' },
   },
   {
     name: 'Smart-Stock Marketplace',

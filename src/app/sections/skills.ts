@@ -6,23 +6,7 @@ import { Reveal } from '../shared/reveal';
   selector: 'app-skills',
   imports: [Reveal],
   changeDetection: ChangeDetectionStrategy.OnPush,
-  template: `
-    <section id="skills" class="section split container" aria-labelledby="skills-title">
-      <h2 id="skills-title">Skills</h2>
-      <div class="groups" appReveal>
-        @for (skill of skills; track skill.group) {
-          <div class="group">
-            <h3>{{ skill.group }}</h3>
-            <ul>
-              @for (item of skill.items; track item) {
-                <li>{{ item }}</li>
-              }
-            </ul>
-          </div>
-        }
-      </div>
-    </section>
-  `,
+  templateUrl: './skills.html',
   styles: `
     .group {
       display: grid;

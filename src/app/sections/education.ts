@@ -6,20 +6,7 @@ import { Reveal } from '../shared/reveal';
   selector: 'app-education',
   imports: [Reveal],
   changeDetection: ChangeDetectionStrategy.OnPush,
-  template: `
-    <section id="education" class="section split container" aria-labelledby="education-title">
-      <h2 id="education-title">Education</h2>
-      <ul appReveal>
-        @for (item of education; track item.degree) {
-          <li>
-            <h3>{{ item.degree }}</h3>
-            <p>{{ item.school }}</p>
-            <p class="meta">{{ item.period }}, {{ item.grade }}</p>
-          </li>
-        }
-      </ul>
-    </section>
-  `,
+  templateUrl: './education.html',
   styles: `
     ul {
       display: grid;

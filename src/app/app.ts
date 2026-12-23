@@ -19,20 +19,7 @@ import { Skills } from './sections/skills';
   selector: 'app-root',
   imports: [About, Contact, Education, Experience, Footer, Header, Hero, Projects, Skills],
   changeDetection: ChangeDetectionStrategy.OnPush,
-  template: `
-    <a class="skip-link" href="#main">Skip to content</a>
-    <app-header />
-    <main id="main" tabindex="-1">
-      <app-hero />
-      <app-about />
-      <app-experience />
-      <app-projects />
-      <app-skills />
-      <app-education />
-      <app-contact />
-    </main>
-    <app-footer />
-  `,
+  templateUrl: './app.html',
 })
 export class App {
   constructor() {

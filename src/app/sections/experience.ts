@@ -6,28 +6,7 @@ import { Reveal } from '../shared/reveal';
   selector: 'app-experience',
   imports: [Reveal],
   changeDetection: ChangeDetectionStrategy.OnPush,
-  template: `
-    <section id="experience" class="section split container" aria-labelledby="experience-title">
-      <h2 id="experience-title">Experience</h2>
-      <ol>
-        @for (job of jobs; track job.company) {
-          <li appReveal>
-            <p class="period">{{ job.period }}</p>
-            <h3>{{ job.title }}</h3>
-            <p class="company">{{ job.company }}, {{ job.place }}</p>
-            @if (job.note) {
-              <p class="note">{{ job.note }}</p>
-            }
-            <ul class="points">
-              @for (point of job.points; track $index) {
-                <li>{{ point }}</li>
-              }
-            </ul>
-          </li>
-        }
-      </ol>
-    </section>
-  `,
+  templateUrl: './experience.html',
   styles: `
     ol {
       margin: 0;

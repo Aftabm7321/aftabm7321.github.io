@@ -4,11 +4,7 @@ import { PROFILE } from '../data/portfolio';
 @Component({
   selector: 'app-footer',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  template: `
-    <footer>
-      <p class="container">© {{ year }} {{ name }} · Built with Angular</p>
-    </footer>
-  `,
+  templateUrl: './footer.html',
   styles: `
     footer {
       padding-block: 1.75rem;

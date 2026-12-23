@@ -8,7 +8,7 @@ h2 {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem;
 }
 
@@ -68,17 +68,19 @@ p {
   }
 }
 
-.visit {
-  display: inline-flex;
-  align-items: center;
-  align-self: flex-start;
-  gap: 0.25rem;
-  margin-top: 1.25rem;
-  font-weight: 600;
-}
-
-/* The two largest projects run full width, with the artwork on alternating sides. */
+/* The two largest projects run full width, with the artwork on alternating sides.
+   The smallest closes the section as a slim row. */
 @media (min-width: 62rem) {
+  article:last-child {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+
+    .body {
+      padding: 1.5rem 2.5rem;
+    }
+  }
+
   article:nth-child(-n + 2) {
     display: grid;
     grid-column: 1 / -1;

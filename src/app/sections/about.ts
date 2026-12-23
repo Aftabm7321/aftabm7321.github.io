@@ -6,23 +6,7 @@ import { Reveal } from '../shared/reveal';
   selector: 'app-about',
   imports: [Reveal],
   changeDetection: ChangeDetectionStrategy.OnPush,
-  template: `
-    <section id="about" class="section split container" aria-labelledby="about-title">
-      <h2 id="about-title">About</h2>
-      <div appReveal>
-        @for (paragraph of about.paragraphs; track $index) {
-          <p>{{ paragraph }}</p>
-        }
-        <ul>
-          @for (stat of about.stats; track stat.label) {
-            <li>
-              <strong>{{ stat.value }}</strong> {{ stat.label }}
-            </li>
-          }
-        </ul>
-      </div>
-    </section>
-  `,
+  templateUrl: './about.html',
   styles: `
     p {
       max-width: 62ch;

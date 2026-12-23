@@ -1,0 +1,87 @@
+:host {
+  display: block;
+}
+
+svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+polygon {
+  stroke-linejoin: round;
+}
+
+.plate-top {
+  fill: var(--surface);
+  stroke: var(--line-strong);
+}
+
+.plate-left {
+  fill: var(--line);
+  stroke: var(--line-strong);
+}
+
+.plate-right {
+  fill: var(--line-strong);
+  stroke: var(--line-strong);
+}
+
+.riser {
+  stroke: var(--accent);
+  stroke-dasharray: 2 5;
+}
+
+.route {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.5;
+}
+
+.box-top {
+  fill: var(--block-top);
+}
+
+.box-left {
+  fill: var(--block-left);
+}
+
+.box-right {
+  fill: var(--block-right);
+}
+
+.accent {
+  .box-top {
+    fill: var(--block-accent-top);
+  }
+
+  .box-left {
+    fill: var(--block-accent-left);
+  }
+
+  .box-right {
+    fill: var(--block-accent-right);
+  }
+}
+
+.ui-strong {
+  fill: var(--block-left);
+}
+
+.ui-soft {
+  fill: var(--tint-strong);
+}
+
+.ui-accent {
+  fill: var(--block-accent-left);
+}
+
+.leader {
+  stroke: var(--line-strong);
+}
+
+text {
+  fill: var(--muted);
+  font-size: 17px;
+  font-weight: 500;
+}

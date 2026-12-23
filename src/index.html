@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mehul Prajapati | Full Stack Developer (Angular, Node.js, NestJS)</title>
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Mehul Prajapati is a full stack developer in Ahmedabad, India, building enterprise web applications with Angular, TypeScript, Node.js and NestJS."
+    />
+    <meta name="author" content="Mehul Prajapati" />
+    <link rel="canonical" href="https://mehulprajapati-dev295.github.io/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mehulprajapati-dev295.github.io/" />
+    <meta property="og:site_name" content="Mehul Prajapati" />
+    <meta property="og:title" content="Mehul Prajapati, Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="I build enterprise web applications, from complex Angular front ends to Node.js and NestJS back ends."
+    />
+    <meta property="og:image" content="https://mehulprajapati-dev295.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mehul Prajapati, Full Stack Developer" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="favicon.ico" sizes="32x32" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+    <script>
+      // Set the theme before first paint. Keep in sync with src/app/core/theme.ts.
+      (function () {
+        var theme = null;
+        try {
+          theme = localStorage.getItem('theme');
+        } catch (e) {}
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <noscript>
+      <p>
+        Mehul Prajapati, Full Stack Developer. This page needs JavaScript; you can reach me at
+        <a href="mailto:mehul2001prajapati@gmail.com">mehul2001prajapati@gmail.com</a>.
+      </p>
+    </noscript>
+    <app-root></app-root>
+  </body>
+</html>

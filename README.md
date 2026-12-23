@@ -19,4 +19,6 @@ If `npm install` stops with `Cannot read properties of null (reading 'edgesOut')
 
 All text lives in `src/app/data/portfolio.ts`. Colours and shared styles are in `src/styles.scss`.
 
-Every push to `main` is tested, built and deployed to GitHub Pages by `.github/workflows/deploy.yml`.
+## Deploy
+
+Merging to `main` does not publish the site. To publish, open **Actions → Deploy to GitHub Pages → Run workflow** on GitHub and keep the branch set to `main`. The workflow runs the tests, builds the site and deploys it.

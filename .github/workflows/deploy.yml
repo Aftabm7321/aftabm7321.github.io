@@ -1,4 +1,4 @@
-name: Deploy to GitHub Pages
+name: Deploy Main
 
 # Started by hand from the Actions tab.
 on:

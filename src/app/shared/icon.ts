@@ -1,0 +1,78 @@
+import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+
+export type IconName =
+  'mail' | 'download' | 'linkedin' | 'github' | 'pin' | 'sun' | 'moon' | 'menu' | 'close' | 'arrow';
+
+/** Decorative inline icon. The surrounding link or button supplies the accessible name. */
+@Component({
+  selector: 'app-icon',
+  changeDetection: ChangeDetectionStrategy.OnPush,
+  template: `
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      @switch (name()) {
+        @case ('mail') {
+          <path d="M3 5.5h18v13H3zM3.5 6l8.5 7 8.5-7" />
+        }
+        @case ('download') {
+          <path d="M12 3.5v11.5M7 10.5l5 5 5-5M4 20.5h16" />
+        }
+        @case ('pin') {
+          <path d="M12 21s-7-6.2-7-11.2a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" />
+          <circle cx="12" cy="9.8" r="2.4" />
+        }
+        @case ('sun') {
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3L7 7M17 17l1.7 1.7M5.3 18.7L7 17M17 7l1.7-1.7"
+          />
+        }
+        @case ('moon') {
+          <path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z" />
+        }
+        @case ('menu') {
+          <path d="M3.5 8h17M3.5 16h17" />
+        }
+        @case ('close') {
+          <path d="M5.5 5.5l13 13M18.5 5.5l-13 13" />
+        }
+        @case ('arrow') {
+          <path d="M7 17L17 7M8.5 7H17v8.5" />
+        }
+        @case ('linkedin') {
+          <path
+            class="solid"
+            d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"
+          />
+        }
+        @case ('github') {
+          <path
+            class="solid"
+            d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.02 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"
+          />
+        }
+      }
+    </svg>
+  `,
+  styles: `
+    :host {
+      display: inline-flex;
+      flex: none;
+    }
+    svg {
+      width: 1.25em;
+      height: 1.25em;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .solid {
+      fill: currentColor;
+      stroke: none;
+    }
+  `,
+})
+export class Icon {
+  readonly name = input.required<IconName>();
+}
